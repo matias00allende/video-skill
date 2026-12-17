@@ -1,0 +1,14 @@
+{
+  "name": "video-skill",
+  "version": "0.2.0",
+  "description": "Skill de video en español: criterio, referencias y scripts probados para planear, producir, montar, subtitular, mezclar y validar video con FFmpeg, incluida la ayuda para video e imágenes con IA generativa.",
+  "author": {
+    "name": "matias00allende",
+    "url": "https://github.com/matias00allende"
+  },
+  "homepage": "https://github.com/matias00allende/video-skill",
+  "repository": "https://github.com/matias00allende/video-skill",
+  "license": "MIT",
+  "keywords": ["skills", "video", "ffmpeg", "subtitulos", "motion-graphics", "español"],
+  "skills": "."
+}
